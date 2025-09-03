@@ -1,0 +1,2 @@
+# gcal_discord_bot
+Googleカレンダー連携用DISCORD_BOT
